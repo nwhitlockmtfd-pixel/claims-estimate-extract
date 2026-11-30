@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 claims_data/
 out.json
+live_result.json
